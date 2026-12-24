@@ -9,7 +9,7 @@
     }
   ],  
   "visibility": "private",
-  "url": "",
+  "url": "https://github.com/streeetspirit/palletizer-102",
   "description": "VIAM-102 handmade module: palletizer",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",
